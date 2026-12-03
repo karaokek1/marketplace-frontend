@@ -1,0 +1,43 @@
+/* Єдина дизайн-система маркетплейсу VEXA (побудована за каркасною структурою макетів) */
+:root {
+  --bg-page: #f3f4f6;
+  --bg-surface: #ffffff;
+  --bg-sidebar: #e9ecef;
+  --bg-sidebar-hover: #dee2e6;
+  --bg-subtle: #f8f9fa;
+
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --text-inverse: #ffffff;
+
+  --accent-primary: #111827;
+  --accent-primary-hover: #1f2937;
+  --accent-brand: #2563eb;
+  --accent-brand-hover: #1d4ed8;
+  --accent-brand-soft: #eff6ff;
+
+  --status-success: #16a34a;
+  --status-success-bg: #dcfce7;
+  --status-warning: #d97706;
+  --status-warning-bg: #fef3c7;
+  --status-danger: #dc2626;
+  --status-danger-bg: #fee2e2;
+
+  --border-color: #e5e7eb;
+  --border-strong: #d1d5db;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 4px 12px rgba(17, 24, 39, 0.08);
+  --shadow-lg: 0 10px 25px rgba(17, 24, 39, 0.12);
+
+  --header-height: 68px;
+  --sidebar-width: 280px;
+  --container-max: 1440px;
+}
